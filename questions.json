@@ -1,0 +1,1202 @@
+[
+{
+"text": "看到街上有人乞讨，你通常会想：他们很多人其实可以找到工作，只是不愿意。",
+"axis": "eco",
+"pole": "market",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "如果小区物业费按房屋面积收取，你会觉得这是合理的。",
+"axis": "eco",
+"pole": "market",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你更佩服白手起家的亿万富翁，而不是一辈子做慈善的普通人。",
+"axis": "eco",
+"pole": "market",
+"reverse": false,
+"discrimination": 1.1,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "同事因为家里有困难而频繁请假，你愿意多分担工作而不求回报。",
+"axis": "eco",
+"pole": "equality",
+"reverse": true,
+"discrimination": 0.7,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "买东西时，你更看重性价比，而不是商家是不是本地小企业。",
+"axis": "eco",
+"pole": "market",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "如果遗产税很高，你会觉得这对努力攒钱留给子女的人不公平。",
+"axis": "eco",
+"pole": "market",
+"reverse": false,
+"discrimination": 1.1,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你认为每个人都应该有机会接受同等质量的教育，哪怕这意味着要多交税。",
+"axis": "eco",
+"pole": "equality",
+"reverse": true,
+"discrimination": 0.5,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "看病时，如果能自费去私立医院快速搞定，你宁愿不排队等公立。",
+"axis": "eco",
+"pole": "market",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你赞成公司给高管的薪水可以是普通员工的几十倍，只要业绩好。",
+"axis": "eco",
+"pole": "market",
+"reverse": false,
+"discrimination": 1.1,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "疫情期间，你认为药店不应该把口罩涨价，而应统一配给。",
+"axis": "eco",
+"pole": "equality",
+"reverse": true,
+"discrimination": 0.6,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "水电燃气这些，你觉得交给私人公司运营比公营更可靠。",
+"axis": "eco",
+"pole": "market",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "看到富人做慈善，你更倾向于认为这只是避税或作秀。",
+"axis": "eco",
+"pole": "equality",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "工作中，你更希望多劳多得、收入差距明显，而不是大家差不多。",
+"axis": "eco",
+"pole": "market",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你觉得外卖平台对骑手的抽成太高，应该被严格管制。",
+"axis": "eco",
+"pole": "equality",
+"reverse": true,
+"discrimination": 0.8,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "如果邻居突然暴富，你第一反应是羡慕他的运气，而不是觉得不公平。",
+"axis": "eco",
+"pole": "market",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你更支持小区停车费按车辆大小或价值来收，而不是一视同仁。",
+"axis": "eco",
+"pole": "market",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "企业裁员时，你认为应严格按能力留人，而不是优先照顾困难家庭员工。",
+"axis": "eco",
+"pole": "market",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "如果你中了彩票，会首先考虑如何投资增值，而不是捐掉大部分。",
+"axis": "eco",
+"pole": "market",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你认为保证每个人都有基本住房比保护房东利益更重要。",
+"axis": "eco",
+"pole": "equality",
+"reverse": true,
+"discrimination": 0.7,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "看到进口水果比国产贵很多，你觉得这就是市场规律，没什么不对。",
+"axis": "eco",
+"pole": "market",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你愿意为“公平贸易”咖啡多付一点钱，以帮助种植农民。",
+"axis": "eco",
+"pole": "equality",
+"reverse": true,
+"discrimination": 0.7,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你认为人工智能取代人工是好事，效率优先，被淘汰的人需要自己转型。",
+"axis": "eco",
+"pole": "market",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "企业赚大钱时，你认为员工也应该得到分红，而不只是固定工资。",
+"axis": "eco",
+"pole": "equality",
+"reverse": true,
+"discrimination": 0.8,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你家楼下小店被连锁超市挤垮了，你觉得这是正常的优胜劣汰。",
+"axis": "eco",
+"pole": "market",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你很难理解为什么有人要把大笔遗产留给宠物而不捐给社会。",
+"axis": "eco",
+"pole": "equality",
+"reverse": true,
+"discrimination": 1.1,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "找工作，你优先考虑高薪而不是稳定轻松的岗位。",
+"axis": "eco",
+"pole": "market",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你觉得最低工资标准设得太高，反而会让一些找不到工作的人更难。",
+"axis": "eco",
+"pole": "market",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "如果社区有人重病众筹，你即使不认识也常会捐款。",
+"axis": "eco",
+"pole": "equality",
+"reverse": true,
+"discrimination": 0.6,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你认为成功的首要因素是个人的努力和聪明，而不是家庭背景或机遇。",
+"axis": "eco",
+"pole": "market",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "那些拿了很多拆迁款的人，你觉得他们该多交点税。",
+"axis": "eco",
+"pole": "equality",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "听到国歌时，你内心会有一种自豪感。",
+"axis": "dip",
+"pole": "nation",
+"reverse": true,
+"discrimination": 0.5,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "如果有机会去国籍不限的太空移民，你更想成为“地球公民”而不是某国代表。",
+"axis": "dip",
+"pole": "world",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "看到外国人批评本国的习俗，你第一反应是反感。",
+"axis": "dip",
+"pole": "nation",
+"reverse": true,
+"discrimination": 1.1,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你更愿意和来自不同国家的同事一起工作，觉得能开阔眼界。",
+"axis": "dip",
+"pole": "world",
+"reverse": false,
+"discrimination": 0.7,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "如果邻居是刚来的移民，你会主动去帮助他们融入。",
+"axis": "dip",
+"pole": "world",
+"reverse": false,
+"discrimination": 0.6,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你觉得本国电影和音乐普遍比外国的好，更值得支持。",
+"axis": "dip",
+"pole": "nation",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "当听到某国发生严重灾难时，你会有捐款的冲动，即使那离你很远。",
+"axis": "dip",
+"pole": "world",
+"reverse": false,
+"discrimination": 0.7,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你认为移民抢走了很多本地人的工作机会。",
+"axis": "dip",
+"pole": "nation",
+"reverse": true,
+"discrimination": 1.1,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "假期旅行，你更喜欢去国外而不是国内。",
+"axis": "dip",
+"pole": "world",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "如果朋友嫁给外国人并移居国外，你内心会有点觉得她不够“爱国”。",
+"axis": "dip",
+"pole": "nation",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "学习外语主要是为了实际用途，而不是为了理解另一种文化。",
+"axis": "dip",
+"pole": "nation",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你认为一个全球通用的语言（比如英语）比保留各种小语种更好。",
+"axis": "dip",
+"pole": "world",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "看到其他国家在技术上领先，你更多感到的是威胁而不是学习机会。",
+"axis": "dip",
+"pole": "nation",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你支持自己城市和外国城市结成友好城市，即使要花一些税款。",
+"axis": "dip",
+"pole": "world",
+"reverse": false,
+"discrimination": 0.8,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "在本国产品和进口产品质量差不多时，你总是优先买国产。",
+"axis": "dip",
+"pole": "nation",
+"reverse": true,
+"discrimination": 0.9,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你认为国际体育赛事中，裁判偏袒对方国家时你会非常愤怒。",
+"axis": "dip",
+"pole": "nation",
+"reverse": true,
+"discrimination": 0.8,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你更倾向认为地球另一端的战争与我们无关，不应介入。",
+"axis": "dip",
+"pole": "nation",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "如果孩子想参加国际环保组织的海外活动，你会全力支持。",
+"axis": "dip",
+"pole": "world",
+"reverse": false,
+"discrimination": 0.6,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你觉得边境应该几乎不设防，让人员自由流动。",
+"axis": "dip",
+"pole": "world",
+"reverse": false,
+"discrimination": 1.2,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你难以接受本国领土哪怕是一块小荒岛被划给别国。",
+"axis": "dip",
+"pole": "nation",
+"reverse": true,
+"discrimination": 0.4,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "看到国际空间站多国合作，你感觉人类团结比一国独大更振奋。",
+"axis": "dip",
+"pole": "world",
+"reverse": false,
+"discrimination": 0.7,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "如果本国企业被外国公司收购，你会感觉不舒服。",
+"axis": "dip",
+"pole": "nation",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "在网络上，你会为被其他国家欺负的陌生国家发声。",
+"axis": "dip",
+"pole": "world",
+"reverse": false,
+"discrimination": 0.8,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "出国时，别人误认为你是另一个国籍，你会立刻纠正。",
+"axis": "dip",
+"pole": "nation",
+"reverse": true,
+"discrimination": 0.9,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你认为发达地区对不发达地区的援助经常被浪费，不如不给。",
+"axis": "dip",
+"pole": "nation",
+"reverse": true,
+"discrimination": 1.1,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你平时会关注全球变暖对太平洋岛国的影响，并为此改变生活习惯。",
+"axis": "dip",
+"pole": "world",
+"reverse": false,
+"discrimination": 0.5,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "跨国婚姻的家庭，你觉得应该让孩子先学好本国语言和文化。",
+"axis": "dip",
+"pole": "nation",
+"reverse": true,
+"discrimination": 0.8,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你认为难民应该被分配到各个国家接收，就像分担责任一样。",
+"axis": "dip",
+"pole": "world",
+"reverse": false,
+"discrimination": 0.9,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "如果本国宣布退出某个国际条约，你倾向认为这一定有理。",
+"axis": "dip",
+"pole": "nation",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "看国际新闻时，你更习惯从“他们”和“我们”的角度思考。",
+"axis": "dip",
+"pole": "nation",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "如果社区安装人脸识别门禁，你会觉得安全和方便，并不担心隐私。",
+"axis": "civ",
+"pole": "authority",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你讨厌那种所有事情都需要上级批准的工作环境。",
+"axis": "civ",
+"pole": "liberty",
+"reverse": true,
+"discrimination": 0.8,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "过马路时即使没车，你也会等绿灯，因为规则就是规则。",
+"axis": "civ",
+"pole": "authority",
+"reverse": false,
+"discrimination": 0.7,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "深夜在无人的街道上，你觉得应该允许行人闯红灯。",
+"axis": "civ",
+"pole": "liberty",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你支持在社交媒体上可以匿名发言，哪怕有人会说很过分的话。",
+"axis": "civ",
+"pole": "liberty",
+"reverse": true,
+"discrimination": 1.1,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "如果学校要求统一发型和着装，你觉得这很合理，减少攀比。",
+"axis": "civ",
+"pole": "authority",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你觉得自己家里的事，外人（包括政府）完全无权过问。",
+"axis": "civ",
+"pole": "liberty",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "为了反恐，你认为安检可以要求查看每个人的包和手机。",
+"axis": "civ",
+"pole": "authority",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "看到有人游行堵路，你第一个念头是应该把他们驱散。",
+"axis": "civ",
+"pole": "authority",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "如果邻居在家里大声放音乐到深夜，你首先会自己上门沟通，而不是报警。",
+"axis": "civ",
+"pole": "liberty",
+"reverse": true,
+"discrimination": 0.9,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你认为疫苗应该是强制接种的，为了大家的健康。",
+"axis": "civ",
+"pole": "authority",
+"reverse": false,
+"discrimination": 0.6,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你不太关心家长群里那些关于学校午餐的争论，觉得学校安排就好。",
+"axis": "civ",
+"pole": "authority",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你乐于遵守公司的考勤制度，即使有些规定看起来不近人情。",
+"axis": "civ",
+"pole": "authority",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你觉得自己种的菜自己吃，政府不应该管。",
+"axis": "civ",
+"pole": "liberty",
+"reverse": true,
+"discrimination": 0.8,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "对未成年人的宵禁，你觉得是个好主意。",
+"axis": "civ",
+"pole": "authority",
+"reverse": false,
+"discrimination": 0.9,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你反感那些动不动就“揭竿而起”抗议的人，觉得他们破坏稳定。",
+"axis": "civ",
+"pole": "authority",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "在网络上，你跟人争论时更看重事实，而不是害怕被封号。",
+"axis": "civ",
+"pole": "liberty",
+"reverse": true,
+"discrimination": 0.8,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "如果有一种芯片植入大脑能预防犯罪，你赞成强制给高危人群植入。",
+"axis": "civ",
+"pole": "authority",
+"reverse": false,
+"discrimination": 1.2,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你认为死刑是对穷凶极恶者最公正的惩罚。",
+"axis": "civ",
+"pole": "authority",
+"reverse": false,
+"discrimination": 1.1,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "如果你开的餐厅，你希望可以完全自主决定菜单和装修，无需审批。",
+"axis": "civ",
+"pole": "liberty",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你认为家长体罚孩子有时是必要的，外人不应干涉。",
+"axis": "civ",
+"pole": "liberty",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "地铁安检让你觉得很有安全感，即使要多花几分钟。",
+"axis": "civ",
+"pole": "authority",
+"reverse": false,
+"discrimination": 0.7,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你支持在小区里养大型犬不需要额外许可，只要主人管好。",
+"axis": "civ",
+"pole": "liberty",
+"reverse": true,
+"discrimination": 0.9,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "流浪汉在公共场所睡觉，你认为应该被劝离以维护市容。",
+"axis": "civ",
+"pole": "authority",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你愿意为了换取更安全的社区，放弃部分个人隐私。",
+"axis": "civ",
+"pole": "authority",
+"reverse": false,
+"discrimination": 0.9,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "如果公司监控员工的上网记录，你会感到很不自在。",
+"axis": "civ",
+"pole": "liberty",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "购买感冒药需要实名登记，你觉得这是合理的。",
+"axis": "civ",
+"pole": "authority",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "在朋友群里，你是那个喜欢组织活动并给大家分配任务的人。",
+"axis": "civ",
+"pole": "authority",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "出门时总会带上身份证，以备检查，你不会觉得不方便。",
+"axis": "civ",
+"pole": "authority",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你认为每个人都有权决定自己生命的终结方式（安乐死）。",
+"axis": "civ",
+"pole": "liberty",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "在家庭聚餐时，你倾向于让长辈先动筷子。",
+"axis": "soc",
+"pole": "tradition",
+"reverse": true,
+"discrimination": 0.6,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你觉得男主外女主内的模式已经过时了。",
+"axis": "soc",
+"pole": "progress",
+"reverse": false,
+"discrimination": 0.7,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "过年时，你更喜欢传统的拜年方式，而不是微信群发。",
+"axis": "soc",
+"pole": "tradition",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "看到男生化妆或穿裙子，你不会有异样的感觉。",
+"axis": "soc",
+"pole": "progress",
+"reverse": false,
+"discrimination": 0.8,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你认为孩子应该跟父亲姓，而不是随母姓或另取一个。",
+"axis": "soc",
+"pole": "tradition",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "如果亲戚是同性恋，你会劝他/她试着去改变，因为这样“不正常”。",
+"axis": "soc",
+"pole": "tradition",
+"reverse": true,
+"discrimination": 1.2,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你更相信中医调理，而不是西医的快速治疗。",
+"axis": "soc",
+"pole": "tradition",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你觉得结婚可以不办婚礼，领个证然后旅行就好。",
+"axis": "soc",
+"pole": "progress",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "听到年轻人说“不生小孩”，你会觉得他们太自私。",
+"axis": "soc",
+"pole": "tradition",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你支持在学校教育中加入更多编程和人工智能课程，减少经典文学。",
+"axis": "soc",
+"pole": "progress",
+"reverse": false,
+"discrimination": 1.1,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你认为国家的传统节日应该比洋节（如圣诞节）更受重视。",
+"axis": "soc",
+"pole": "tradition",
+"reverse": true,
+"discrimination": 0.9,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "看到纹身很多的人，你下意识会觉得他们不太靠谱。",
+"axis": "soc",
+"pole": "tradition",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你觉得退休后住进养老院是完全可以接受的，不必由子女照顾。",
+"axis": "soc",
+"pole": "progress",
+"reverse": false,
+"discrimination": 0.8,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "朋友聚会时，你总是那个愿意尝试新餐厅和奇怪食物的人。",
+"axis": "soc",
+"pole": "progress",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "对于“不孝有三，无后为大”的说法，你基本认同。",
+"axis": "soc",
+"pole": "tradition",
+"reverse": true,
+"discrimination": 1.1,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "如果父母老了，你会觉得把他们送到养老院是不孝。",
+"axis": "soc",
+"pole": "tradition",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "在公共场合，你会特别看不惯那些穿着暴露的人。",
+"axis": "soc",
+"pole": "tradition",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你认为换工作频繁的人不够稳重，不值得信任。",
+"axis": "soc",
+"pole": "tradition",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你对变性人使用自己想去的厕所完全没意见。",
+"axis": "soc",
+"pole": "progress",
+"reverse": false,
+"discrimination": 0.7,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "家里装修，你更喜欢现代简约风，而不是中式古典。",
+"axis": "soc",
+"pole": "progress",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你尊敬那些一辈子没离开过家乡、安分守己的老人。",
+"axis": "soc",
+"pole": "tradition",
+"reverse": true,
+"discrimination": 0.9,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "看电视剧时，你更喜欢历史正剧，而不是科幻或穿越剧。",
+"axis": "soc",
+"pole": "tradition",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你认为手机让人与人之间的关系更疏远了。",
+"axis": "soc",
+"pole": "tradition",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "如果将来有仿生人伴侣，你认为这也是正常的感情。",
+"axis": "soc",
+"pole": "progress",
+"reverse": false,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你很难接受吃昆虫蛋白，即使它更环保。",
+"axis": "soc",
+"pole": "tradition",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你觉得学校不应该只以成绩论英雄，艺术体育同样重要。",
+"axis": "soc",
+"pole": "progress",
+"reverse": false,
+"discrimination": 0.7,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你认为古典音乐比流行音乐更有内涵，值得推广。",
+"axis": "soc",
+"pole": "tradition",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": false,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "如果朋友突然辞去高薪工作去流浪，你会觉得他疯了。",
+"axis": "soc",
+"pole": "tradition",
+"reverse": true,
+"discrimination": 1.0,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你会主动了解并庆祝其他文化的节日，觉得很有趣。",
+"axis": "soc",
+"pole": "progress",
+"reverse": false,
+"discrimination": 0.8,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+},
+{
+"text": "你认为姓氏应该可以父母双方合起来新创一个。",
+"axis": "soc",
+"pole": "progress",
+"reverse": false,
+"discrimination": 0.9,
+"social_desirability": true,
+"twin_id": null,
+"follow_up": null
+}
+]
